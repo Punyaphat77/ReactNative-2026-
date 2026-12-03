@@ -1,7 +1,7 @@
-import { router } from "expo-router";
+import { Link, router } from "expo-router";
 import { ScrollView, StyleSheet, Text, TouchableOpacity } from "react-native";
 
-const RED = "#FF3B30";
+const RED = "#21b1f9";
 
 export default function Index() {
   return (
@@ -97,7 +97,6 @@ export default function Index() {
         <Text style={styles.linkText}>Ex12</Text>
       </TouchableOpacity>
 
-      
       <TouchableOpacity
         style={[styles.link, { backgroundColor: RED }]}
         onPress={() => router.push("/resort")}
@@ -105,7 +104,9 @@ export default function Index() {
         <Text style={styles.linkText}>Resort</Text>
       </TouchableOpacity>
 
-      
+      <Link href={"/health" as any} style={[styles.link, { backgroundColor: RED }]}>
+        <Text style={styles.linkText}>Health</Text>
+      </Link>
     </ScrollView>
   );
 }
